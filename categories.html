@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories - Bookstore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header and navigation menu -->
+    <header>
+        <h1>Bookstore</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="books.html">Books</a>
+            <a href="categories.html">Categories</a>
+            <a href="cart.html">Cart</a>
+            <a href="about.html">About &amp; Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="welcome">
+            <h2>Book Categories</h2>
+            <p>Search a book by its title.</p>
+            <input type="text" id="searchBox" placeholder="Type a book title" onkeyup="searchBooks()">
+            <button onclick="searchBooks()">Search</button>
+            <p id="noResult"></p>
+        </div>
+
+        <h2 class="category-name" id="fiction">Fiction</h2>
+        <div class="book-row category-row">
+            <div class="book">
+                <img src="images/2.jpeg" alt="Little Women book">
+                <h3>Little Women</h3>
+                <p>by Louisa May Alcott</p>
+                <p class="price">Rs. 900</p>
+                <p>The story of four sisters who grow up together in a loving family.</p>
+                <button onclick="addToCart('Little Women', 900)">Add to Cart</button>
+            </div>
+            <div class="book">
+                <img src="images/3.jpeg" alt="The Princess Diaries">
+                <h3>The Princess Diaries</h3>
+                <p>by Meg Cabot</p>
+                <p class="price">Rs. 1000</p>
+                <p>An ordinary New York girl finds out she is the princess of a small European country.</p>
+                <button onclick="addToCart('The Princess Diaries', 1000)">Add to Cart</button>
+            </div>
+        </div>
+
+        <h2 class="category-name" id="mystery">Mystery</h2>
+        <div class="book-row category-row">
+            <div class="book">
+                <img src="images/4.jpeg" alt="The Body in the Library">
+                <h3>The Body in the Library</h3>
+                <p>by Agatha Christie</p>
+                <p class="price">Rs. 950</p>
+                <p>Miss Marple helps to solve the mystery of a young woman found dead in a quiet English village.</p>
+                <button onclick="addToCart('The Body in the Library', 950)">Add to Cart</button>
+            </div>
+        </div>
+
+        <h2 class="category-name" id="science-fiction">Science Fiction</h2>
+        <div class="book-row category-row">
+            <div class="book">
+                <img src="images/5.jpeg" alt="Flowers for Algernon">
+                <h3>Flowers for Algernon</h3>
+                <p>by Daniel Keyes</p>
+                <p class="price">Rs. 1100</p>
+                <p>A man becomes a genius after a science experiment and learns what it means to be happy.</p>
+                <button onclick="addToCart('Flowers for Algernon', 1100)">Add to Cart</button>
+            </div>
+        </div>
+
+        <h2 class="category-name" id="history">History</h2>
+        <div class="book-row category-row">
+            <div class="book">
+                <img src="images/6.jpeg" alt="Marie Antoinette: The Journey">
+                <h3>Marie Antoinette: The Journey</h3>
+                <p>by Antonia Fraser</p>
+                <p class="price">Rs. 1800</p>
+                <p>The life of the last queen of France, from a young girl in Austria to the French Revolution.</p>
+                <button onclick="addToCart('Marie Antoinette: The Journey', 1800)">Add to Cart</button>
+            </div>
+        </div>
+
+        <h2 class="category-name" id="biography">Biography</h2>
+        <div class="book-row category-row">
+            <div class="book">
+                <img src="images/7.jpeg" alt="From the Corner of the Oval">
+                <h3>From the Corner of the Oval</h3>
+                <p>by Beck Dorey-Stein</p>
+                <p class="price">Rs. 1500</p>
+                <p>A young woman tells her story of working for the US president and travelling with him.</p>
+                <button onclick="addToCart('From the Corner of the Oval', 1500)">Add to Cart</button>
+            </div>
+            <div class="book">
+                <img src="images/11.jpeg" alt="Is Everyone Hanging Out Without Me?">
+                <h3>Is Everyone Hanging Out Without Me?</h3>
+                <p>by Mindy Kaling</p>
+                <p class="price">Rs. 1400</p>
+                <p>Funny stories from the actress and writer about her life and work.</p>
+                <button onclick="addToCart('Is Everyone Hanging Out Without Me?', 1400)">Add to Cart</button>
+            </div>
+        </div>
+
+        <h2 class="category-name" id="romance">Romance</h2>
+        <div class="book-row category-row">
+            <div class="book">
+                <img src="images/8.jpeg" alt="Persuasion">
+                <h3>Persuasion</h3>
+                <p>by Jane Austen</p>
+                <p class="price">Rs. 850</p>
+                <p>Anne Elliot gets a second chance at love with the man she refused years ago.</p>
+                <button onclick="addToCart('Persuasion', 850)">Add to Cart</button>
+            </div>
+        </div>
+
+        <h2 class="category-name" id="educational">Educational Books</h2>
+        <div class="book-row category-row">
+            <div class="book">
+                <img src="images/9.jpeg" alt="Shakespeare: A Very Short Introduction">
+                <h3>Shakespeare: A Very Short Introduction</h3>
+                <p>by Germaine Greer</p>
+                <p class="price">Rs. 1200</p>
+                <p>A short and easy guide to the life, plays and times of William Shakespeare.</p>
+                <button onclick="addToCart('Shakespeare: A Very Short Introduction', 1200)">Add to Cart</button>
+            </div>
+        </div>
+
+        <h2 class="category-name" id="self-help">Self-Help</h2>
+        <div class="book-row category-row">
+            <div class="book">
+                <img src="images/10.jpeg" alt="Burnout">
+                <h3>Burnout</h3>
+                <p>by Emily and Amelia Nagoski</p>
+                <p class="price">Rs. 1600</p>
+                <p>Explains why we feel stressed and tired, and shows simple ways to feel better.</p>
+                <button onclick="addToCart('Burnout', 1600)">Add to Cart</button>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Bookstore | Student Web Project</p>
+        <p>Email: bookstore.project@example.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

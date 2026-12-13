@@ -1,0 +1,156 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: seashell;
+    color: black;
+}
+
+header, footer {
+    background-color: rosybrown;
+    color: seashell;
+    text-align: center;
+    padding: 12px;
+}
+
+header h1 {
+    margin: 8px;
+    font-family: Georgia, serif;
+}
+
+nav a {
+    display: inline-block;
+    color: seashell;
+    text-decoration: none;
+    padding: 8px 14px;
+}
+
+nav a:hover {
+    background-color: palevioletred;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    font-family: Georgia, serif;
+}
+
+.center, .welcome {
+    text-align: center;
+}
+
+.welcome {
+    background-color: pink;
+    padding: 20px;
+}
+
+/* Books are placed side by side */
+.book-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.book {
+    width: 200px;
+    background-color: linen;
+    border: 1px solid peru;
+    border-radius: 8px;
+    padding: 12px;
+    text-align: center;
+}
+
+/* Same size for every cover */
+img {
+    width: 150px;
+    height: 225px;
+    object-fit: cover;
+}
+
+.featured {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    background-color: linen;
+    border: 4px double palevioletred;
+    padding: 20px;
+}
+
+.featured div {
+    max-width: 350px;
+}
+
+.price {
+    font-weight: bold;
+    color: palevioletred;
+}
+
+button {
+    background-color: palevioletred;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rosybrown;
+}
+
+.category-name {
+    background-color: palevioletred;
+    color: white;
+    padding: 8px;
+}
+
+/* Wider cards on the categories page */
+.category-row .book {
+    width: 420px;
+    text-align: left;
+}
+
+/* Picture on the left, text on the right */
+.category-row img {
+    float: left;
+    margin-right: 15px;
+}
+
+input, textarea {
+    padding: 8px;
+    border: 1px solid palevioletred;
+}
+
+#searchBox {
+    width: 250px;
+}
+
+form {
+    max-width: 400px;
+}
+
+form input, form textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: linen;
+}
+
+th, td {
+    border: 1px solid peru;
+    padding: 10px;
+    text-align: left;
+}

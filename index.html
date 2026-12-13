@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Bookstore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header and navigation menu -->
+    <header>
+        <h1>Bookstore</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="books.html">Books</a>
+            <a href="categories.html">Categories</a>
+            <a href="cart.html">Cart</a>
+            <a href="about.html">About &amp; Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="welcome">
+            <h2>Welcome to Our Bookstore</h2>
+            <p>Find stories to enjoy and books to learn from, all in one place.</p>
+        </div>
+
+        <h2>Book of the Day</h2>
+        <div class="featured">
+            <img src="images/2.jpeg" alt="Little Women">
+            <div>
+                <!-- The mark tag highlights this text -->
+                <p><mark>&#9733; Today's Special Pick &#9733;</mark></p>
+                <h3>Little Women</h3>
+                <p>by Lousia May Alcott</p>
+                <p class="price">Rs. 1400</p>
+                <p>The story of four sisters who grow up together in a loving family.</p>
+                <button onclick="addToCart('Little Women', 1400)">Add to Cart</button>
+            </div>
+        </div>
+
+        <h2>Popular Books</h2>
+        <div class="book-row">
+            <div class="book">
+                <img src="images/3.jpeg" alt="The Princess Diaries">
+                <h3>The Princess Diaries</h3>
+                <p>by Meg Cabot</p>
+                <p class="price">Rs. 950</p>
+                <p>An ordinary New York girl finds out she is the princess of of a small European country.</p>
+                <button onclick="addToCart('The Princess Diaries', 950)">Add to Cart</button>
+            </div>
+            <div class="book">
+                <img src="images/5.jpeg" alt="Flowers for Algernon">
+                <h3>Flowers for Algernon</h3>
+                <p>by Daniel Keyes</p>
+                <p class="price">Rs. 1500</p>
+                <p>A man becomes a genius after a science experiment and learns what it means to be happy.</p>
+                <button onclick="addToCart('Flowers for Algernon', 1500)">Add to Cart</button>
+            </div>
+            <div class="book">
+                <img src="images/8.jpeg" alt="Persuasion">
+                <h3>Persuasion</h3>
+                <p>by Jane Austen</p>
+                <p class="price">Rs. 850</p>
+                <p>Anne Elliot gets a second chance at love with the man she refused years ago.</p>
+                <button onclick="addToCart('Persuasion', 850)">Add to Cart</button>
+            </div>
+            <div class="book">
+                <img src="images/4.jpeg" alt="The Body in the Library">
+                <h3>The Body in the Library</h3>
+                <p>by Agatha Christie</p>
+                <p class="price">Rs. 1100</p>
+                <p>Miss Marple helps to solve the mystery of a young woman found dead in a quiet English village.</p>
+                <button onclick="addToCart('the Body in the Library', 1100)">Add to Cart</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Bookstore | Student Web Project</p>
+        <p>Email: bookstore.project@example.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
